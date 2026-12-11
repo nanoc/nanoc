@@ -51,7 +51,7 @@ module Nanoc
         has_pre = rep.snapshot_defs.any? { |sd| sd.name == :pre }
         snapshot_name = snapshot || (has_pre ? :pre : :last)
 
-        # Check existance of snapshot
+        # Check existence of snapshot
         snapshot_def =
           rep.snapshot_defs.reverse.find { |sd| sd.name == snapshot_name }
         unless snapshot_def
