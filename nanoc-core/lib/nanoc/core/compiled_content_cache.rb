@@ -33,7 +33,9 @@ module Nanoc
         # cached (which was the case in older versions of Nanoc).
         return nil if [textual_content_map, binary_content_map].any?(&:nil?)
 
-        textual_content_map.merge(binary_content_map)
+        # Older binary caches can still have entries for snapshots that
+        # became textual. The textual cache always replaces its entries.
+        binary_content_map.merge(textual_content_map)
       end
 
       def include?(rep)

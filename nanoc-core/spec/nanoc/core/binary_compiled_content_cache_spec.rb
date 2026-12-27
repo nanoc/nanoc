@@ -58,6 +58,15 @@ describe Nanoc::Core::BinaryCompiledContentCache do
         .from(nil)
         .to({})
     end
+
+    it 'clears the previous snapshots for the representation' do
+      cache[item_rep] = { last: content }
+
+      expect { subject }
+        .to change { cache[item_rep].keys }
+        .from([:last])
+        .to([])
+    end
   end
 
   describe 'replacing existing content with itself' do
