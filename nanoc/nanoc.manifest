@@ -19,7 +19,6 @@ lib/nanoc/extra/srcset_parser.rb
 lib/nanoc/filters.rb
 lib/nanoc/filters/asciidoc.rb
 lib/nanoc/filters/asciidoctor.rb
-lib/nanoc/filters/bluecloth.rb
 lib/nanoc/filters/coffeescript.rb
 lib/nanoc/filters/colorize_syntax.rb
 lib/nanoc/filters/colorize_syntax/colorizers.rb

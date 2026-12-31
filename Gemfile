@@ -6,6 +6,7 @@ gemspec path: 'nanoc'
 gemspec path: 'nanoc-core'
 gemspec path: 'nanoc-cli'
 gemspec path: 'nanoc-checking'
+gemspec path: 'nanoc-bluecloth'
 gemspec path: 'nanoc-dart-sass'
 gemspec path: 'nanoc-deploying'
 gemspec path: 'nanoc-external'
@@ -101,4 +102,9 @@ end
 if RUBY_VERSION >= '4.1' && Time.now.to_s < '2027-02'
   # Skip for a while, until this works again on Ruby 4.1
   gem 'eventmachine', github: 'eventmachine/eventmachine'
+end
+
+if RUBY_VERSION >= '4.1' && Time.now.to_s < '2027-07'
+  # Skip for a while, until this works again on Ruby 4.1
+  override 'bluecloth', in: 'nanoc-bluecloth', with: nil
 end

@@ -1,0 +1,18 @@
+# frozen_string_literal: true
+
+require 'minitest/test_task'
+require 'rubocop/rake_task'
+
+RuboCop::RakeTask.new(:rubocop)
+
+Minitest::TestTask.create :test do |t|
+  t.test_globs = Dir['test/**/test_*.rb']
+  t.libs << 'test'
+  t.verbose = false
+end
+
+task :gem do
+  sh('gem build *.gemspec')
+end
+
+task default: [:test, :rubocop]

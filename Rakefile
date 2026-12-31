@@ -21,6 +21,7 @@ packages = [
   'nanoc-core',
   'nanoc-cli',
   'nanoc-checking',
+  'nanoc-bluecloth',
   'nanoc-dart-sass',
   'nanoc-deploying',
   'nanoc-external',

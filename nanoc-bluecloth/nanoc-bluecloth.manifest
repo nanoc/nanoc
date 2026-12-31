@@ -1,0 +1,8 @@
+LICENSE
+NEWS.md
+README.md
+
+lib/nanoc-bluecloth.rb
+lib/nanoc/bluecloth.rb
+lib/nanoc/bluecloth/filter.rb
+lib/nanoc/bluecloth/version.rb
