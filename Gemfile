@@ -58,7 +58,8 @@ group :plugins do
   gem 'adsf', '~> 1.5'
   gem 'adsf-live', '~> 1.5'
   gem 'asciidoctor', '~> 2.0'
-  if RUBY_VERSION < '4.1'
+  if RUBY_VERSION < '4.1' && Time.now.to_s < '2027-02'
+    # Skip for a while, until this works again on Ruby 4.1
     gem 'bluecloth', '~> 2.2', platforms: :ruby
   end
   gem 'builder', '~> 3.3'
@@ -97,8 +98,7 @@ group :plugins do
   gem 'yuicompressor', '~> 1.3'
 end
 
-if RUBY_VERSION >= '4.1'
-  override 'eventmachine', in: 'nanoc-live', with: nil
-  override 'eventmachine', in: 'adsf-live', with: nil
-  override 'eventmachine', in: 'em-websocket', with: nil
+if RUBY_VERSION >= '4.1' && Time.now.to_s < '2027-02'
+  # Skip for a while, until this works again on Ruby 4.1
+  gem 'eventmachine', github: 'eventmachine/eventmachine'
 end
