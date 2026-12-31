@@ -70,6 +70,27 @@ jobs:
         run: bundle exec rake nanoc:test
         timeout-minutes: 3
 
+  test-nanoc-bluecloth:
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        # NOTE: Excludes Ruby 4.1 (bluecloth is not compatible with Ruby 4.1)
+        ruby-version: ["3.2", "3.3", "3.4", "4.0"]
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: ${{ matrix.ruby-version }}
+          bundler-cache: true
+
+      - name: Test nanoc-bluecloth
+        run: bundle exec rake nanoc_bluecloth:test
+        timeout-minutes: 3
+
   test-nanoc-cli:
     runs-on: ubuntu-latest
 

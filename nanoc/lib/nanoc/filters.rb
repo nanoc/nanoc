@@ -2,11 +2,27 @@
 
 # @api private
 module Nanoc::Filters
+  class ExtractedFilterIsUnavailableError < StandardError
+  end
+end
+
+begin
+  require 'nanoc-bluecloth'
+rescue LoadError
+  class Nanoc::Filters::BlueCloth < Nanoc::Filter
+    identifier :bluecloth
+
+    def run(_content, _params = {})
+      warn 'The :bluecloth filter is no longer included with Nanoc. ' \
+           'Add the `nanoc-bluecloth` gem into the `nanoc` group in your Gemfile: ' \
+           '`bundle add --group=nanoc nanoc-bluecloth`'
+      raise ExtractedFilterIsUnavailableError, 'Filter has been extracted: nanoc-bluecloth'
+    end
+  end
 end
 
 require_relative 'filters/asciidoc'
 require_relative 'filters/asciidoctor'
-require_relative 'filters/bluecloth'
 require_relative 'filters/colorize_syntax'
 require_relative 'filters/coffeescript'
 require_relative 'filters/erb'
