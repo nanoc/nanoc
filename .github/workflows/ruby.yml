@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby-version: ["4.0"]
+        ruby-version: ["4.1"]
 
     steps:
       - uses: actions/checkout@v7
@@ -37,7 +37,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby-version: ["3.2", "3.3", "3.4", "4.0"]
+        ruby-version: ["3.2", "3.3", "3.4", "4.0", "4.1"]
 
     steps:
       - uses: actions/checkout@v7
@@ -58,7 +58,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby-version: ["3.2", "3.3", "3.4", "4.0"]
+        ruby-version: ["3.2", "3.3", "3.4", "4.0", "4.1"]
 
     steps:
       - uses: actions/checkout@v7
@@ -79,7 +79,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby-version: ["3.2", "3.3", "3.4", "4.0"]
+        ruby-version: ["3.2", "3.3", "3.4", "4.0", "4.1"]
 
     steps:
       - uses: actions/checkout@v7
@@ -100,7 +100,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby-version: ["3.2", "3.3", "3.4", "4.0"]
+        ruby-version: ["3.2", "3.3", "3.4", "4.0", "4.1"]
 
     steps:
       - uses: actions/checkout@v7
@@ -121,7 +121,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby-version: ["3.2", "3.3", "3.4", "4.0"]
+        ruby-version: ["3.2", "3.3", "3.4", "4.0", "4.1"]
 
     steps:
       - uses: actions/checkout@v7
@@ -142,7 +142,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby-version: ["3.2", "3.3", "3.4", "4.0"]
+        ruby-version: ["3.2", "3.3", "3.4", "4.0", "4.1"]
 
     steps:
       - uses: actions/checkout@v7
@@ -163,7 +163,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby-version: ["3.2", "3.3", "3.4", "4.0"]
+        ruby-version: ["3.2", "3.3", "3.4", "4.0", "4.1"]
 
     steps:
       - uses: actions/checkout@v7
@@ -184,7 +184,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby-version: ["3.2", "3.3", "3.4", "4.0"]
+        ruby-version: ["3.2", "3.3", "3.4", "4.0", "4.1"]
 
     steps:
       - uses: actions/checkout@v7
@@ -205,7 +205,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby-version: ["3.2", "3.3", "3.4", "4.0"]
+        ruby-version: ["3.2", "3.3", "3.4", "4.0", "4.1"]
 
     steps:
       - uses: actions/checkout@v7
@@ -226,7 +226,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby-version: ["3.2", "3.3", "3.4", "4.0"]
+        ruby-version: ["3.2", "3.3", "3.4", "4.0", "4.1"]
 
     steps:
       - uses: actions/checkout@v7
@@ -247,7 +247,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby-version: ["3.2", "3.3", "3.4", "4.0"]
+        ruby-version: ["3.2", "3.3", "3.4", "4.0", "4.1"]
 
     steps:
       - uses: actions/checkout@v7
@@ -268,7 +268,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby-version: ["3.2", "3.3", "3.4", "4.0"]
+        ruby-version: ["3.2", "3.3", "3.4", "4.0", "4.1"]
 
     steps:
       - uses: actions/checkout@v7
