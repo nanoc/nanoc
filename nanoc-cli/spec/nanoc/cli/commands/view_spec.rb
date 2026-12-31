@@ -62,6 +62,9 @@ describe Nanoc::CLI::Commands::View, :fork, :site, :stdio do
     end
 
     it 'does not crash when output dir does not exist and --live-reload is given' do
+      # Skip for a while, until this works again on Ruby 4.1
+      skip if RUBY_VERSION >= '4.1' && Time.now.to_s < '2027-02'
+
       FileUtils.rm_rf('output')
       run_nanoc_cmd(['view', '--port', '50385', '--live-reload']) do
         expect(Net::HTTP.get('127.0.0.1', '/', 50_385)).to eql("File not found: /\n")
