@@ -104,7 +104,6 @@ describe Nanoc::Checking::Checks::ExternalLinks do
 
     let(:check) do
       described_class.create(site).tap do |c|
-        # rubocop:disable-next RSpec/InstanceVariable
         def c.request_url_once(_url)
           @enum ||= Enumerator.new do |y|
             y << Net::HTTPResponse.new('1.1', '302', 'look elsewhere').tap do |h|
@@ -131,7 +130,6 @@ describe Nanoc::Checking::Checks::ExternalLinks do
 
     let(:check) do
       described_class.create(site).tap do |c|
-        # rubocop:disable-next RSpec/InstanceVariable
         def c.request_url_once(_url)
           @enum ||= Enumerator.new do |y|
             y << Net::HTTPResponse.new('1.1', '302', 'look elsewhere')
