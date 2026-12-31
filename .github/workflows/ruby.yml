@@ -24,7 +24,6 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ matrix.ruby-version }}
-          rubygems: 3.4.9 # https://github.com/ruby/psych/discussions/607
           bundler-cache: true
 
       - name: Test style
@@ -45,7 +44,6 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ matrix.ruby-version }}
-          rubygems: 3.4.9 # https://github.com/ruby/psych/discussions/607
           bundler-cache: true
 
       - name: Test nanoc-core
@@ -66,7 +64,6 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ matrix.ruby-version }}
-          rubygems: 3.4.9 # https://github.com/ruby/psych/discussions/607
           bundler-cache: true
 
       - name: Test nanoc
@@ -87,7 +84,6 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ matrix.ruby-version }}
-          rubygems: 3.4.9 # https://github.com/ruby/psych/discussions/607
           bundler-cache: true
 
       - name: Test nanoc-cli
@@ -108,7 +104,6 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ matrix.ruby-version }}
-          rubygems: 3.4.9 # https://github.com/ruby/psych/discussions/607
           bundler-cache: true
 
       - name: Test nanoc-checking
@@ -129,7 +124,6 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ matrix.ruby-version }}
-          rubygems: 3.4.9 # https://github.com/ruby/psych/discussions/607
           bundler-cache: true
 
       - name: Test nanoc-dart-sass
@@ -150,7 +144,6 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ matrix.ruby-version }}
-          rubygems: 3.4.9 # https://github.com/ruby/psych/discussions/607
           bundler-cache: true
 
       - name: Test nanoc-deploying
@@ -171,7 +164,6 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ matrix.ruby-version }}
-          rubygems: 3.4.9 # https://github.com/ruby/psych/discussions/607
           bundler-cache: true
 
       - name: Test nanoc-external
@@ -192,7 +184,6 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ matrix.ruby-version }}
-          rubygems: 3.4.9 # https://github.com/ruby/psych/discussions/607
           bundler-cache: true
 
       - name: Test nanoc-org-mode
@@ -213,7 +204,6 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ matrix.ruby-version }}
-          rubygems: 3.4.9 # https://github.com/ruby/psych/discussions/607
           bundler-cache: true
 
       - name: Test nanoc-live
@@ -234,7 +224,6 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ matrix.ruby-version }}
-          rubygems: 3.4.9 # https://github.com/ruby/psych/discussions/607
           bundler-cache: true
 
       - name: Test nanoc-tilt
@@ -255,7 +244,6 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ matrix.ruby-version }}
-          rubygems: 3.4.9 # https://github.com/ruby/psych/discussions/607
           bundler-cache: true
 
       - name: Test nanoc-spec
@@ -276,7 +264,6 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ matrix.ruby-version }}
-          rubygems: 3.4.9 # https://github.com/ruby/psych/discussions/607
           bundler-cache: true
 
       - name: Test guard-nanoc
