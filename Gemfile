@@ -58,7 +58,9 @@ group :plugins do
   gem 'adsf', '~> 1.5'
   gem 'adsf-live', '~> 1.5'
   gem 'asciidoctor', '~> 2.0'
-  gem 'bluecloth', '~> 2.2', platforms: :ruby
+  if RUBY_VERSION < "4.1"
+    gem 'bluecloth', '~> 2.2', platforms: :ruby
+  end
   gem 'builder', '~> 3.3'
   gem 'coderay', '~> 1.1'
   gem 'coffee-script', '~> 2.4'
@@ -93,4 +95,10 @@ group :plugins do
   gem 'typogruby', '~> 1.0'
   gem 'w3c_validators', '~> 1.3'
   gem 'yuicompressor', '~> 1.3'
+end
+
+if RUBY_VERSION >= "4.1"
+  override "eventmachine", in: 'nanoc-live', with: nil
+  override "eventmachine", in: 'adsf-live', with: nil
+  override "eventmachine", in: 'em-websocket', with: nil
 end
