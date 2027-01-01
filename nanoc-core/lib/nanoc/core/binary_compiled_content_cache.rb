@@ -53,10 +53,7 @@ module Nanoc
       # This cached compiled content is a hash where the keys are the snapshot
       # names, and the values the compiled content at the given snapshot.
       def []=(rep, content)
-        @cache[rep.item.identifier] ||= {}
-        @cache[rep.item.identifier][rep.name] ||= {}
-        rep_cache = @cache[rep.item.identifier][rep.name]
-
+        rep_cache = {}
         content.each do |snapshot, binary_content|
           # Check
           if Nanoc::Core::ContractsSupport.enabled? &&
@@ -77,6 +74,10 @@ module Nanoc
           FileUtils.mkdir_p(File.dirname(filename))
           smart_cp(binary_content.filename, filename)
         end
+
+        @cache[rep.item.identifier] ||= {}
+        @cache[rep.item.identifier][rep.name] = rep_cache
+        content
       end
 
       def prune(items:)
